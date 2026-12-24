@@ -1,0 +1,8 @@
+model: yolo11n.pt
+data: data/processed/dataset_v1/dataset.yaml
+epochs: 25
+imgsz: 640
+batch: 8
+patience: 10
+project: runs
+name: traffic_v1

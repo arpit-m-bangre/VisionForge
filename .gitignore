@@ -1,0 +1,21 @@
+﻿# Ignore virtual env, large videos/frames, and heavy training runs
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/raw_videos/*.mp4
+data/raw_videos/*.avi
+data/raw_videos/*.mkv
+data/raw_videos/*.mov
+data/unseen_test.mp4
+data/interim/frames/*.jpg
+data/interim/frames/*.png
+runs/
+.DS_Store
+
+
+
+.agents/
+.claude/
+data/processed/
+data/interim/cvat_export/

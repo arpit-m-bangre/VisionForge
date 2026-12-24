@@ -1,0 +1,6 @@
+video_id,filename,file_path,file_size_mb,width,height,fps,total_frames,duration_sec,status,error,sha256,processing_status
+clip_01,clip_01.mp4,data/raw_videos/clip_01.mp4,4.02,1280,720,29.97,1049,35.0,Valid,,94560f6964ad9f9075483408af1378056860bda1057a0130a85b6b35f66ba53a,Completed
+clip_02,clip_02.mp4,data/raw_videos/clip_02.mp4,10.26,1280,720,30.0,1050,35.0,Valid,,43a5467fad331ea39755fb815133e3027310faf1321e88a7aaf418dc58d934f5,Completed
+clip_03,clip_03.mp4,data/raw_videos/clip_03.mp4,9.6,1280,720,30.0,1050,35.0,Valid,,fa49238aa125a637653f6ae26016cd297e0993ed2b640835bbae96e4e4e46cf7,Completed
+clip_04,clip_04.mp4,data/raw_videos/clip_04.mp4,8.73,1280,720,29.97,1049,35.0,Valid,,7ff7525697fa5568fb762fe9e57532e8222557c70b097e1f1a714628e735e445,Completed
+clip_05,clip_05.mp4,data/raw_videos/clip_05.mp4,11.37,1280,720,25.0,875,35.0,Valid,,d2c386ef3816d646f6106c708aa663f3f51f180deac2a76b2e201d0f67f004a9,Completed

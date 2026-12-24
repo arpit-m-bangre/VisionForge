@@ -1,0 +1,4 @@
+split,frames,car,motorcycle,bus,truck
+train,35,306,0,0,9
+val,10,80,0,0,7
+test,10,124,9,0,6
